@@ -2,7 +2,7 @@
 
 **Founder, [MatrixStone Labs](https://matrixstone.xcore.bot)** · Full-Stack AI Agents, Security Forensics & Deterministic Systems · B.S. Computer Science (Beijing Institute of Technology) · Beijing  
 *Free to think. Exact to the byte. — Models interpret. Code computes. Evidence arbitrates.*  
-Contact: [`xiaoziqi@gmail.com`](mailto:xiaoziqi@gmail.com) · Lab Inquiries: [`labs@xcore.bot`](mailto:labs@xcore.bot) · Web: [`matrixstone.xcore.bot`](https://matrixstone.xcore.bot)
+Contact: [`xiaoziqi@gmail.com`](mailto:xiaoziqi@gmail.com) · Web: [`matrixstone.xcore.bot`](https://matrixstone.xcore.bot)
 
 [![MatrixStone Labs](https://img.shields.io/badge/MatrixStone%20Labs-matrixstone.xcore.bot-0F172A)](https://matrixstone.xcore.bot) [![X (@sinoziqi)](https://img.shields.io/badge/X-%40sinoziqi-000000?logo=x&logoColor=white)](https://x.com/sinoziqi) [![Bluesky (@sinoziqi.bsky.social)](https://img.shields.io/badge/Bluesky-%40sinoziqi.bsky.social-0285FF?logo=bluesky&logoColor=white)](https://bsky.app/profile/sinoziqi.bsky.social) [![DEV.to (@sinoziqi)](https://img.shields.io/badge/DEV.to-%40sinoziqi-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/sinoziqi) [![Hashnode (@sinoziqi)](https://img.shields.io/badge/Hashnode-%40sinoziqi-2962FF?logo=hashnode&logoColor=white)](https://hashnode.com/@sinoziqi) [![Open Collective (@sinoziqi)](https://img.shields.io/badge/Open%20Collective-%40sinoziqi-7FADF2?logo=opencollective&logoColor=white)](https://opencollective.com/sinoziqi) [![Hacker News (sinoziqi)](https://img.shields.io/badge/Hacker%20News-sinoziqi-FF6600?logo=ycombinator&logoColor=white)](https://news.ycombinator.com/user?id=sinoziqi)
 
@@ -47,7 +47,7 @@ Founder-engineer with 12+ years architecting cross-border clearing/settlement in
 
 ## 核心开源项目与实验室导览（中文）
 
-**[MatrixStone Labs（矩石智能 · MS Labs）](https://matrixstone.xcore.bot)** 创始人 · 北京理工大学计算机科学与技术学士（**全国计算机博弈锦标赛幻影围棋季军** · 中国人工智能学会 CAAI 主办 · 2010 第四届） · 12 年以上跨境清结算与高可靠系统架构经验。理念：**放手去想，寸步不差 —— 模型负责理解，程序负责准确，证据负责裁决。**（个人邮箱：[`xiaoziqi@gmail.com`](mailto:xiaoziqi@gmail.com) · 实验室合作：[`labs@xcore.bot`](mailto:labs@xcore.bot)）
+**[MatrixStone Labs（矩石智能 · MS Labs）](https://matrixstone.xcore.bot)** 创始人 · 北京理工大学计算机科学与技术学士（**全国计算机博弈锦标赛幻影围棋季军** · 中国人工智能学会 CAAI 主办 · 2010 第四届） · 12 年以上跨境清结算与高可靠系统架构经验。理念：**放手去想，寸步不差 —— 模型负责理解，程序负责准确，证据负责裁决。**（个人邮箱：[`xiaoziqi@gmail.com`](mailto:xiaoziqi@gmail.com) · 官网：[`matrixstone.xcore.bot`](https://matrixstone.xcore.bot)）
 
 实验室围绕 **四大主线**（**XCore** `*.xcore.bot` 智能体锻造与确定性运行、**StarShield** 净室离线取证与反电汇分诊、**TruthLens OpenAudit** 科学源数据核验、**AlphaDragon** 闭门点时防泄漏与 `Google TabNet × GCP` 样本外方法论研究）与 **五大底座**（**StarBrain** 1024 维白盒记忆与零大模型前置路由、**StarTrain** 语义去重/`QUALITY_SEAL`/`rsLoRA` 专精蒸馏、**StarExam** 考训隔离独立主考院与 Rogan-Gladen 校准、**StarDeck** 事件驱动多智能体编排与人工门禁、**DiffQuorum** 跨家族盲审微内核）构建全栈确定性工程体系。旗下五大核心开源套件全员获评 Linux 基金会 OpenSSF Silver 银牌（`#16602` / `#16658` / `#16679` / `#16718` / `#16755`），并支持官方 Homebrew 源 [`Ziqi/tap`](https://github.com/Ziqi/homebrew-tap) 一键安装：
 
