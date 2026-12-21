@@ -11,7 +11,7 @@ Systems engineer (B.S. CS, Beijing Institute of Technology) with 12+ years of ex
 
 - **Velociraptor / LevelDB** — Contributed the pure-Go Chromium/Electron LevelDB state-recovery parser and CLI ([`Velocidex/go-leveldb#1`](https://github.com/Velocidex/go-leveldb/pull/1), Apache-2.0, merged) and the native `leveldb()` VQL plugin integration ([`Velocidex/velociraptor#5257`](https://github.com/Velocidex/velociraptor/pull/5257), merged); companion artifact merged at [`Velocidex/velociraptor-docs#1375`](https://github.com/Velocidex/velociraptor-docs/pull/1375).
 - **`google/dfindexeddb`** — Issue report on Castagnoli `CRC32C` validation of LevelDB WAL records under 1-bit corruption ([`google/dfindexeddb#92`](https://github.com/google/dfindexeddb/issues/92)).
-- **OWASP GenAI Data Security Initiative** — Submitted bilingual (`EN` / `ZH`) indirect prompt-injection test cases `TC-0456`–`TC-0467` ([`GenAI-Data-Security-Initiative#119`](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/pull/119), open).
+- **OWASP GenAI Data Security Initiative** — Submitted bilingual (`EN` / `ZH`) indirect prompt-injection test cases `TC-0456`–`TC-0467` ([`GenAI-Data-Security-Initiative#119`](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/pull/119), merged).
 
 ---
 
@@ -57,7 +57,7 @@ Internal engineering components: **StarDeck** (event-driven multi-agent orchestr
 
 - **Velociraptor / LevelDB** — 为 Velociraptor 上游贡献纯 Go 的 Chromium/Electron LevelDB 状态恢复解析库与命令行工具（[`Velocidex/go-leveldb#1`](https://github.com/Velocidex/go-leveldb/pull/1)，Apache-2.0，已合入）。主仓原生 `leveldb()` VQL 插件（[`Velocidex/velociraptor#5257`](https://github.com/Velocidex/velociraptor/pull/5257)）与配套社区规则（[`Velocidex/velociraptor-docs#1375`](https://github.com/Velocidex/velociraptor-docs/pull/1375)）均已合入。
 - **`google/dfindexeddb`** — 在 [`google/dfindexeddb#92`](https://github.com/google/dfindexeddb/issues/92) 提交了 LevelDB WAL 单比特损坏下的 Castagnoli `CRC32C` 校验复现报告。
-- **OWASP GenAI Data Security Initiative** — 提交中英双语间接提示词注入测试集 `TC-0456`–`TC-0467`（[`GenAI-Data-Security-Initiative#119`](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/pull/119)，审核中）。
+- **OWASP GenAI Data Security Initiative** — 提交中英双语间接提示词注入测试集 `TC-0456`–`TC-0467`（[`GenAI-Data-Security-Initiative#119`](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/pull/119)，已合入）。
 
 ### 研发方向与共享组件
 
