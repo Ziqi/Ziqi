@@ -1,13 +1,13 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/raptor-boundary-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/raptor-boundary-light.svg">
-  <img alt="Computational Forensics · Deterministic Verification · AI Systems Security" src="assets/raptor-boundary-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://ziqi.github.io/assets/raptor-boundary-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://ziqi.github.io/assets/raptor-boundary-light.svg">
+  <img alt="Computational Forensics · Deterministic Verification · AI Systems Security" src="https://ziqi.github.io/assets/raptor-boundary-dark.svg" width="100%">
 </picture>
 
 ## Ziqi
 
 **Computational Forensics · Deterministic Verification · AI Systems Security**  
-Founder, **[MatrixStone Labs](https://matrixstone.xcore.bot)** · Beijing · B.S. in Computer Science, BIT (*3rd Place, Phantom Go — CAAI 2010*)
+Founder, **MatrixStone Labs** · Beijing · [ziqi.github.io](https://ziqi.github.io) · B.S. in Computer Science, BIT (*3rd Place, Phantom Go — CAAI 2010*)
 
 Technical founder and hands-on systems engineer (12+ years founding and architecting cross-border financial clearing systems). Building zero-dependency deterministic verifiers over **raw bytes** (`"rb"`), **50-digit interval bounds**, **hardware Roofline limits**, and **cryptographic provenance** (`Ed25519` / `RFC 3161`) for AI-native workflows.
 
@@ -27,12 +27,25 @@ Technical founder and hands-on systems engineer (12+ years founding and architec
 - **[moov-io/ach](https://github.com/moov-io/ach)** (`Go`) — Fixed `nil`-`Addenda02` dereference panic in `BatchMTE.InvalidEntries` across NACHA financial clearing reader and validation paths ([`#2119`](https://github.com/moov-io/ach/pull/2119)).
 - **[OWASP GenAI Security](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative)** — Bilingual indirect prompt-injection test cases for financial triage workflows ([`#119`](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/pull/119)).
 
-### 中文简介
+---
+
+### 中文简介 · 肖子琦
 
 **计算取证 · 确定性核验 · AI 系统安全**  
-**[MatrixStone Labs（矩石智能）](https://matrixstone.xcore.bot) 创始人** · 北京 · 北理工计算机学士（2010 第四届全国计算机博弈锦标赛幻影围棋季军 · CAAI）。  
-技术创始人兼一线系统构建者（12+ 年跨境金融清结算连续创业与核心系统架构经验），专注面向 AI 时代构建零外部依赖的计算取证与确定性核验基础设施。核心代码已合入 **Velociraptor** 与 **Moov ACH** 上游主仓，6 个开源仓库获 **Linux 基金会 OpenSSF Silver（银牌）** 认证。
+**MatrixStone Labs（矩石智能）创始人** · 北京 · [个人主页 ziqi.github.io](https://ziqi.github.io)（[中文简历 PDF](https://ziqi.github.io/cv-zh.pdf) / [English CV](https://ziqi.github.io/cv.pdf)） · 北京理工大学计算机学士（2010 第四届全国计算机博弈锦标赛幻影围棋季军 · CAAI）。
+
+技术创始人兼一线系统构建者（12+ 年跨境金融清结算连续创业与核心系统架构经验），面向 AI 原生工作流构建零外部依赖的计算取证与确定性核验基础设施 —— 以原始字节溯源（`"rb"`）、50 位闭区间算术、硬件物理带宽边界与密码学证据封签（`Ed25519` / `RFC 3161`）约束概率模型抽取误差。
+
+| 开源系统 | 确定性核验定位 | 公开实证与分发 |
+| :--- | :--- | :--- |
+| **[TruthLens OpenAudit](https://github.com/Ziqi/truthlens-openaudit)** | 50 位精度十进制闭区间与格点科研/临床源数据核验引擎（`0` 依赖 · 19 工具只读 MCP · *仅报告算术与结构不一致*） | [10,613 记录公开观测站](https://ziqi.github.io/truthlens-openaudit/) · 9 篇 PubPeer 审计 · [DOI](https://doi.org/10.5281/zenodo.24943547) |
+| **[OpenAudit-Local](https://github.com/Ziqi/openaudit-local)** | 本地双 `71 MB` Apple Silicon MLX LoRA 槽位抽取与 `truthlens-openaudit` 确定性裁决协同终端（`PUBLIC-REPRO-30`） | [预印本 DOI](https://doi.org/10.5281/zenodo.25324274) · `MIT` |
+| **[StarShield Forensics](https://github.com/Ziqi/starshield-forensics)** | 离线只读取证引擎与 11 工具 MCP：Velociraptor 采集包对账、LevelDB 墓碑恢复、PDF `/ObjStm` 差异检视与 `RFC 3161` 固证（`0` 依赖） | [门户](https://ziqi.github.io/starshield/) · `PyPI` · `brew` · [4n6 报道](https://thisweekin4n6.com/2026/11/29/week-48-2026/) |
+| **[DiffQuorum](https://github.com/Ziqi/diffquorum)** | 哈希绑定盲审（`SHA-256`）、训考物理隔离金库校验与 Rogan–Gladen 统计评委偏差校准（`0` 依赖） | `brew` · `OpenSSF Silver` |
+| **[StarHub Kit](https://github.com/Ziqi/starhub-kit)** | 声明式 AI 沙箱与多站点组网防火墙编译器，确定性输出 `nftables`、`macOS pf`、`Tailscale ACL` 与 `Sing-box`（`0` 依赖） | `brew` · `Nix` · `SLSA L3` |
+
+- **上游主仓代码合入**：**Velociraptor & go-leveldb**（纯 Go LevelDB 状态与墓碑恢复引擎 [`go-leveldb#1`](https://github.com/Velocidex/go-leveldb/pull/1)、原生 `leveldb()` VQL 插件 [`#5257`](https://github.com/Velocidex/velociraptor/pull/5257)、实时 WAL 刷新与 `Chrome.LocalStorage` [`#5282`](https://github.com/Velocidex/velociraptor/pull/5282)，已随 `v0.77.6` 正式发布） · **moov-io/ach**（NACHA 清算报文空指针校验修复 [`#2119`](https://github.com/moov-io/ach/pull/2119)） · **OWASP GenAI Security**（金融单证提示词注入测试集 [`#119`](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/pull/119)）。
 
 ---
 
-<sub>OpenSSF Best Practices Silver (×6) · SLSA Build L3 · PyPI PEP 740 · <a href="https://github.com/Ziqi/homebrew-tap">Ziqi/homebrew-tap</a> · ORCID <a href="https://orcid.org/0009-0009-8338-0363">0009-0009-8338-0363</a> · <a href="mailto:xiaoziqi@gmail.com">xiaoziqi@gmail.com</a> · <a href="https://x.com/sinoziqi">@sinoziqi</a> · <a href="https://bsky.app/profile/sinoziqi.bsky.social">Bluesky</a></sub>
+<sub>OpenSSF Best Practices Silver (×6) · SLSA Build L3 · PyPI PEP 740 · <a href="https://ziqi.github.io">ziqi.github.io</a> · <a href="https://github.com/Ziqi/homebrew-tap">Ziqi/homebrew-tap</a> · ORCID <a href="https://orcid.org/0009-0009-8338-0363">0009-0009-8338-0363</a> · <a href="mailto:xiaoziqi@gmail.com">xiaoziqi@gmail.com</a> · <a href="https://x.com/sinoziqi">@sinoziqi</a> · <a href="https://bsky.app/profile/sinoziqi.bsky.social">Bluesky</a></sub>
