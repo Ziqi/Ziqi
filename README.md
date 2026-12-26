@@ -7,9 +7,9 @@
 ## Ziqi
 
 **Computational Forensics · Deterministic Verification · AI Systems Security**  
-Founder, **MatrixStone Labs** · Beijing · [ziqi.github.io](https://ziqi.github.io) · B.S. in Computer Science, BIT (*3rd Place, Phantom Go — CAAI 2010*)
+Founder, **XCore** & **MatrixStone Labs** · Beijing · [ziqi.github.io](https://ziqi.github.io) · B.S. in Computer Science, BIT (*3rd Place, Phantom Go — CAAI 2010*)
 
-Technical founder and hands-on systems engineer (12+ years founding and architecting cross-border financial clearing systems). Building zero-dependency deterministic verifiers over **raw bytes** (`"rb"`), **50-digit interval bounds**, **hardware Roofline limits**, and **cryptographic provenance** (`Ed25519` / `RFC 3161`) for AI-native workflows.
+Technical founder and hands-on systems architect — leading **XCore** (digital forensics & deterministic compliance verification) and **MatrixStone Labs** (on-premises AI compute & verification infrastructure), following 12+ years founding three cross-border clearing and customs-supervision infrastructure ventures (`USD 200M+` CPA-attested `9610` settlement, `RMB 30M` NDRC central-budget hub, `CAC`-filed blockchain traceability, China UnionPay clearing integration) and serving as Outbound Expert Advisor to Beijing DHH & Dongwei Law Firms and former concurrent regional Deputy GM at CIECC. Building zero-dependency deterministic verifiers over **raw bytes** (`"rb"`), **50-digit interval bounds**, **hardware Roofline limits**, and **cryptographic provenance** (`Ed25519` / `RFC 3161`) for AI-native workflows.
 
 ### Systems
 
@@ -32,9 +32,9 @@ Technical founder and hands-on systems engineer (12+ years founding and architec
 ### 中文简介 · 肖子琦
 
 **计算取证 · 确定性核验 · AI 系统安全**  
-**MatrixStone Labs（矩石智能）创始人** · 北京 · [个人主页 ziqi.github.io](https://ziqi.github.io)（[中文简历 PDF](https://ziqi.github.io/cv-zh.pdf) / [English CV](https://ziqi.github.io/cv.pdf)） · 北京理工大学计算机学士（2010 第四届全国计算机博弈锦标赛幻影围棋季军 · CAAI）。
+**XCore & MatrixStone Labs（矩石智能）创始人** · 北京 · [个人主页 ziqi.github.io](https://ziqi.github.io)（[中文简历 PDF](https://ziqi.github.io/cv-zh.pdf) / [English CV](https://ziqi.github.io/cv.pdf)） · 北京理工大学计算机学士 · 北京大学课题组助研（2010 第四届全国计算机博弈锦标赛幻影围棋季军 · CAAI）。
 
-技术创始人兼一线系统构建者（12+ 年跨境金融清结算连续创业与核心系统架构经验），面向 AI 原生工作流构建零外部依赖的计算取证与确定性核验基础设施 —— 以原始字节溯源（`"rb"`）、50 位闭区间算术、硬件物理带宽边界与密码学证据封签（`Ed25519` / `RFC 3161`）约束概率模型抽取误差。
+技术创始人兼一线系统构建者 —— 现创立 **XCore**（数字取证与确定性合规核验平台）与 **MatrixStone Labs · 矩石智能**（私有化 AI 算力与专精核验底座）；此前连续创立三家跨境清结算与海关监管基建企业（主导会计师鉴证逾 2 亿美元 `9610` 三单清结算、国家发改委 3,000 万海关监管中心投建、商业银行受控支付、国家网信办备案区块链溯源及中国银联清关对接），兼任北京德和衡、北京东卫律师事务所出海专家顾问及原央企中咨公司区域专家兼副总。面向 AI 原生工作流构建零外部依赖的计算取证与确定性核验基础设施 —— 以原始字节溯源（`"rb"`）、50 位闭区间算术、硬件物理带宽边界与密码学证据封签（`Ed25519` / `RFC 3161`）约束概率模型抽取误差。
 
 | 开源系统 | 确定性核验定位 | 公开实证与分发 |
 | :--- | :--- | :--- |
