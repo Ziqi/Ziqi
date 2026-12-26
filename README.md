@@ -15,7 +15,7 @@ Technical founder and hands-on systems architect — leading **XCore** (digital 
 
 | System | Deterministic Role | Proof |
 | :--- | :--- | :--- |
-| **[TruthLens OpenAudit](https://github.com/Ziqi/truthlens-openaudit)** | 50-digit `Decimal` closed-interval & lattice verifier for published scientific data (`0 deps` · 19-tool MCP · *reports arithmetic/structural inconsistencies only*) | [10,613-Record Observatory](https://ziqi.github.io/truthlens-openaudit/) · 9 PubPeer Audits · [DOI](https://doi.org/10.5281/zenodo.24943547) |
+| **[TruthLens OpenAudit](https://github.com/Ziqi/truthlens-openaudit)** | 50-digit `Decimal` closed-interval & lattice verifier for published scientific data (`0 deps` · `preflight` CI hook · 19-tool MCP · `0/1,000` benign holdout · *reports arithmetic/structural inconsistencies only*) | [100k-Record Observatory](https://ziqi.github.io/truthlens-openaudit/) · 9 PubPeer Audits · [DOI](https://doi.org/10.5281/zenodo.24943547) |
 | **[OpenAudit-Local](https://github.com/Ziqi/openaudit-local)** | Pairs `2 × 71 MB` Apple Silicon MLX LoRA slot extractors with `truthlens-openaudit` as the deterministic referee (`PUBLIC-REPRO-30`) | [Preprint DOI](https://doi.org/10.5281/zenodo.25324274) · `MIT` |
 | **[StarShield Forensics](https://github.com/Ziqi/starshield-forensics)** | Read-only (`"rb"`) DFIR engine & 11-tool MCP: Velociraptor ZIP reconciliation, LevelDB WAL/SSTable tombstone carving, PDF `/ObjStm` diffs & `RFC 3161` sealing (`0 deps`) | `PyPI` · `brew` · [This Week in 4n6](https://thisweekin4n6.com/2026/11/29/week-48-2026/) |
 | **[DiffQuorum](https://github.com/Ziqi/diffquorum)** | Hash-blinded diff review (`SHA-256`), isolated holdout vaults & Rogan–Gladen statistical evaluator calibration (`0 deps`) | `brew` · `OpenSSF Silver` |
@@ -38,7 +38,7 @@ Technical founder and hands-on systems architect — leading **XCore** (digital 
 
 | 开源系统 | 确定性核验定位 | 公开实证与分发 |
 | :--- | :--- | :--- |
-| **[TruthLens OpenAudit](https://github.com/Ziqi/truthlens-openaudit)** | 50 位精度十进制闭区间与格点科研/临床源数据核验引擎（`0` 依赖 · 19 工具只读 MCP · *仅报告算术与结构不一致*） | [10,613 记录公开观测站](https://ziqi.github.io/truthlens-openaudit/) · 9 篇 PubPeer 审计 · [DOI](https://doi.org/10.5281/zenodo.24943547) |
+| **[TruthLens OpenAudit](https://github.com/Ziqi/truthlens-openaudit)** | 50 位精度十进制闭区间与格点科研/临床源数据核验引擎（`0` 依赖 · `preflight` CI 门禁 · 19 工具只读 MCP · `0/1,000` 良性留出 · *仅报告算术与结构不一致*） | [100,000 记录公开观测站](https://ziqi.github.io/truthlens-openaudit/) · 9 篇 PubPeer 审计 · [DOI](https://doi.org/10.5281/zenodo.24943547) |
 | **[OpenAudit-Local](https://github.com/Ziqi/openaudit-local)** | 本地双 `71 MB` Apple Silicon MLX LoRA 槽位抽取与 `truthlens-openaudit` 确定性裁决协同终端（`PUBLIC-REPRO-30`） | [预印本 DOI](https://doi.org/10.5281/zenodo.25324274) · `MIT` |
 | **[StarShield Forensics](https://github.com/Ziqi/starshield-forensics)** | 离线只读取证引擎与 11 工具 MCP：Velociraptor 采集包对账、LevelDB 墓碑恢复、PDF `/ObjStm` 差异检视与 `RFC 3161` 固证（`0` 依赖） | [门户](https://ziqi.github.io/starshield/) · `PyPI` · `brew` · [4n6 报道](https://thisweekin4n6.com/2026/11/29/week-48-2026/) |
 | **[DiffQuorum](https://github.com/Ziqi/diffquorum)** | 哈希绑定盲审（`SHA-256`）、训考物理隔离金库校验与 Rogan–Gladen 统计评委偏差校准（`0` 依赖） | `brew` · `OpenSSF Silver` |

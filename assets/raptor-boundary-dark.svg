@@ -43,6 +43,6 @@
   <!-- Telemetry Divider & Five-Dimension Invariant Bar -->
   <line x1="16" y1="95" x2="744" y2="95" stroke="#21262D" stroke-width="1"/>
   <text x="380" y="115" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="9.2" letter-spacing="0.25">
-    <tspan fill="#E6EDF3" font-weight="600">12+ YRS</tspan><tspan fill="#7D8590"> CLEARING &amp; SYSTEMS  ·  </tspan><tspan fill="#E6EDF3" font-weight="600">50-DIGIT</tspan><tspan fill="#7D8590"> EXACT DECIMAL  ·  </tspan><tspan fill="#E6EDF3" font-weight="600">10,613</tspan><tspan fill="#7D8590"> AUDITED RECORDS  ·  </tspan><tspan fill="#E6EDF3" font-weight="600">6×</tspan><tspan fill="#7D8590"> OPENSSF SILVER  ·  </tspan><tspan fill="#3FB950" font-weight="700">0</tspan><tspan fill="#7D8590"> RUNTIME DEPS</tspan>
+    <tspan fill="#E6EDF3" font-weight="600">12+ YRS</tspan><tspan fill="#7D8590"> CLEARING &amp; SYSTEMS  ·  </tspan><tspan fill="#E6EDF3" font-weight="600">50-DIGIT</tspan><tspan fill="#7D8590"> EXACT DECIMAL  ·  </tspan><tspan fill="#E6EDF3" font-weight="600">100,000</tspan><tspan fill="#7D8590"> AUDITED RECORDS  ·  </tspan><tspan fill="#E6EDF3" font-weight="600">6×</tspan><tspan fill="#7D8590"> OPENSSF SILVER  ·  </tspan><tspan fill="#3FB950" font-weight="700">0</tspan><tspan fill="#7D8590"> RUNTIME DEPS</tspan>
   </text>
 </svg>
