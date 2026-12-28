@@ -27,6 +27,7 @@ Technical founder and hands-on systems architect — leading **XCore** (digital 
 ### Upstream
 
 - **[Velocidex/velociraptor](https://github.com/Velocidex/velociraptor)** & **[go-leveldb](https://github.com/Velocidex/go-leveldb)** (`Go`) — Pure-Go Chromium/Electron LevelDB state-recovery engine ([`go-leveldb#1`](https://github.com/Velocidex/go-leveldb/pull/1)), native `leveldb()` VQL plugin ([`#5257`](https://github.com/Velocidex/velociraptor/pull/5257)), and live WAL refresh + `Chrome.LocalStorage` ([`#5282`](https://github.com/Velocidex/velociraptor/pull/5282), shipped in `v0.77.6`).
+- **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** (`Rust`) — Bounded unrecognized unified-memory GPUs by system RAM bandwidth in the Roofline fit estimator ([`#1502`](https://github.com/AlexsJones/llmfit/pull/1502)).
 - **[moov-io/ach](https://github.com/moov-io/ach)** (`Go`) — Fixed `nil`-`Addenda02` dereference panic in `BatchMTE.InvalidEntries` across NACHA financial clearing reader and validation paths ([`#2119`](https://github.com/moov-io/ach/pull/2119)).
 - **[OWASP GenAI Security](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative)** — Bilingual indirect prompt-injection test cases for financial triage workflows ([`#119`](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/pull/119)).
 
@@ -50,7 +51,7 @@ Technical founder and hands-on systems architect — leading **XCore** (digital 
 
 <sub>配套开源仓：[OpenAudit-Local](https://github.com/Ziqi/openaudit-local)（双 `71 MB` MLX LoRA 与确定性核验终端，[DOI](https://doi.org/10.5281/zenodo.25324274)） · [DiffQuorum](https://github.com/Ziqi/diffquorum)（`SHA-256` 哈希盲审与 Rogan–Gladen 评委校准，OpenSSF Silver）。</sub>
 
-- **上游主仓代码合入**：**Velociraptor & go-leveldb**（纯 Go LevelDB 状态与墓碑恢复引擎 [`go-leveldb#1`](https://github.com/Velocidex/go-leveldb/pull/1)、原生 `leveldb()` VQL 插件 [`#5257`](https://github.com/Velocidex/velociraptor/pull/5257)、实时 WAL 刷新与 `Chrome.LocalStorage` [`#5282`](https://github.com/Velocidex/velociraptor/pull/5282)，已随 `v0.77.6` 正式发布） · **moov-io/ach**（NACHA 清算报文空指针校验修复 [`#2119`](https://github.com/moov-io/ach/pull/2119)） · **OWASP GenAI Security**（金融单证提示词注入测试集 [`#119`](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/pull/119)）。
+- **上游主仓代码合入**：**Velociraptor & go-leveldb**（纯 Go LevelDB 状态与墓碑恢复引擎 [`go-leveldb#1`](https://github.com/Velocidex/go-leveldb/pull/1)、原生 `leveldb()` VQL 插件 [`#5257`](https://github.com/Velocidex/velociraptor/pull/5257)、实时 WAL 刷新与 `Chrome.LocalStorage` [`#5282`](https://github.com/Velocidex/velociraptor/pull/5282)，已随 `v0.77.6` 正式发布） · **AlexsJones/llmfit**（Rust 统一内存 GPU 物理带宽边界约束修复 [`#1502`](https://github.com/AlexsJones/llmfit/pull/1502)） · **moov-io/ach**（NACHA 清算报文空指针校验修复 [`#2119`](https://github.com/moov-io/ach/pull/2119)） · **OWASP GenAI Security**（金融单证提示词注入测试集 [`#119`](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/pull/119)）。
 
 ---
 
